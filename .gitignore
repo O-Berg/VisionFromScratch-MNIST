@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+_local_archive/
+
+MNIST_Dataset/*.csv
+MNIST_Dataset/*.gz
+MNIST_Dataset/*.zip
+
+*.log

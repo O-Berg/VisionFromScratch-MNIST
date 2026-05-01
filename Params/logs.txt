@@ -1,0 +1,1 @@
+Accuracy;92.7;Structure;[784, 10, 10]

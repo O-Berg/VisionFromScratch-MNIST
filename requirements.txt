@@ -1,0 +1,6 @@
+keyboard
+matplotlib
+numpy
+pandas
+pillow
+pygame
